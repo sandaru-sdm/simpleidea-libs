@@ -1,0 +1,23 @@
+{
+  "name": "@simpleidea/receipt",
+  "version": "0.1.0",
+  "description": "One receipt design for 58mm and 80mm rolls, A5 and A4, with a visual designer for React. Prints Sinhala and Tamil.",
+  "license": "MIT",
+  "author": "Simple Idea (https://simpleidea.lk)",
+  "type": "module",
+  "sideEffects": ["*.css"],
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./react": { "types": "./dist/react.d.ts", "default": "./dist/react.js" },
+    "./designer.css": "./css/designer.css"
+  },
+  "types": "./dist/index.d.ts",
+  "files": ["dist", "css", "README.md", "CHANGELOG.md", "LICENSE", "NOTICE"],
+  "engines": { "node": ">=22" },
+  "scripts": { "build": "tsc -p tsconfig.json" },
+  "dependencies": { "uqr": "^0.1.3" },
+  "peerDependencies": { "react": ">=18" },
+  "peerDependenciesMeta": { "react": { "optional": true } },
+  "keywords": ["receipt", "thermal", "print", "58mm", "80mm", "invoice", "pos", "sinhala", "tamil", "react", "designer"],
+  "publishConfig": { "access": "public" }
+}

@@ -1,0 +1,34 @@
+.si-designer {
+  --si-text: #111827;
+  --si-muted: #4b5563;
+  --si-border: #9ca3af;
+  --si-surface: #ffffff;
+  --si-back: #e5e7eb;
+  --si-accent: #1d4ed8;
+  --si-radius: 8px;
+}
+/* The :where() keeps these easy to override from your own CSS. */
+:where(.si-designer) { display: grid; gap: 20px; color: var(--si-text); font-size: 14px; line-height: 1.5; }
+@media (min-width: 860px) { :where(.si-designer) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; } }
+:where(.si-designer *) { box-sizing: border-box; }
+:where(.si-designer-edit, .si-designer-preview) { min-width: 0; }
+:where(.si-designer-field) { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+:where(.si-designer-blocks) { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; outline: none; }
+:where(.si-designer-blocks > li) { border: 1px solid var(--si-border); border-radius: var(--si-radius); padding: 10px; background: var(--si-surface); display: grid; gap: 8px; }
+:where(.si-designer-bar) { display: flex; align-items: center; gap: 4px; }
+:where(.si-designer-name) { flex: 1; font-weight: 600; }
+:where(.si-designer button) { min-width: 36px; min-height: 36px; padding: 4px 10px; border: 1px solid var(--si-border); border-radius: 6px; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+:where(.si-designer button:hover) { border-color: var(--si-accent); }
+:where(.si-designer button[aria-disabled="true"]) { opacity: 0.4; cursor: default; }
+:where(.si-designer input:not([type]), .si-designer textarea, .si-designer select) { min-height: 36px; padding: 6px 8px; border: 1px solid var(--si-border); border-radius: 6px; background: var(--si-surface); color: inherit; font: inherit; }
+:where(.si-designer input:not([type]), .si-designer textarea) { width: 100%; }
+:where(.si-designer textarea) { resize: vertical; }
+:where(.si-designer button, .si-designer input, .si-designer textarea, .si-designer select):focus-visible { outline: 2px solid var(--si-accent); outline-offset: 2px; }
+:where(.si-designer-options) { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; color: var(--si-muted); font-size: 13px; }
+:where(.si-designer fieldset) { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+:where(.si-designer legend) { float: left; padding: 0; margin-right: 4px; }
+:where(.si-designer fieldset label) { display: inline-flex; align-items: center; gap: 4px; min-height: 28px; }
+:where(.si-designer-add) { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+:where(.si-designer-hint) { margin: 12px 0 0; color: var(--si-muted); font-size: 12px; overflow-wrap: anywhere; }
+:where(.si-designer-said) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+:where(.si-designer-paper) { margin-top: 12px; padding: 16px; border-radius: var(--si-radius); background: var(--si-back); }

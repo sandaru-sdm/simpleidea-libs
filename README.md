@@ -6,6 +6,7 @@ Free, open source tools for Sri Lankan developers, by [Simple Idea](https://simp
 |---|---|
 | [`@simpleidea/sinhala`](packages/sinhala) | FM, DL-Manel and Kaputa text to Unicode, and back |
 | [`@simpleidea/sinhala-fonts`](packages/sinhala-fonts) | Six free Sinhala web fonts, ready to import |
+| [`@simpleidea/receipt`](packages/receipt) | Receipts for 58mm, 80mm, A5 and A4, with a visual designer |
 
 ```sh
 npm install

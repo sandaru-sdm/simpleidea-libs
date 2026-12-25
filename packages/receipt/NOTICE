@@ -1,0 +1,8 @@
+@simpleidea/receipt
+Copyright (c) 2026 Simple Idea. MIT License.
+
+The block designer and the roll and page layouts come from SimpleKade, a
+product of Simple Idea.
+
+QR codes are made by uqr (https://github.com/unjs/uqr), MIT License, installed
+as a dependency.

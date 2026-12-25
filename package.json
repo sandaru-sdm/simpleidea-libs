@@ -2,13 +2,17 @@
   "name": "simpleidea-libs",
   "private": true,
   "type": "module",
-  "workspaces": ["packages/*"],
+  "workspaces": [
+    "packages/*"
+  ],
   "scripts": {
     "build": "npm run build --workspaces --if-present",
     "test": "vitest run"
   },
   "devDependencies": {
+    "@types/react": "^19.3.4",
     "publint": "^0.3.25",
+    "react": "^19.3.1",
     "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   }
