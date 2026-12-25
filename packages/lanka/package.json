@@ -7,15 +7,59 @@
   "type": "module",
   "sideEffects": false,
   "exports": {
-    "./words": { "types": "./dist/words.d.ts", "default": "./dist/words.js" },
-    "./nic": { "types": "./dist/nic.d.ts", "default": "./dist/nic.js" },
-    "./phone": { "types": "./dist/phone.d.ts", "default": "./dist/phone.js" },
-    "./places": { "types": "./dist/places.d.ts", "default": "./dist/places.js" },
-    "./holidays": { "types": "./dist/holidays/index.d.ts", "default": "./dist/holidays/index.js" }
+    "./words": {
+      "types": "./dist/words.d.ts",
+      "default": "./dist/words.js"
+    },
+    "./nic": {
+      "types": "./dist/nic.d.ts",
+      "default": "./dist/nic.js"
+    },
+    "./phone": {
+      "types": "./dist/phone.d.ts",
+      "default": "./dist/phone.js"
+    },
+    "./places": {
+      "types": "./dist/places.d.ts",
+      "default": "./dist/places.js"
+    },
+    "./holidays": {
+      "types": "./dist/holidays/index.d.ts",
+      "default": "./dist/holidays/index.js"
+    }
   },
-  "files": ["dist", "README.md", "CHANGELOG.md", "LICENSE", "NOTICE"],
-  "engines": { "node": ">=22" },
-  "scripts": { "build": "tsc -p tsconfig.json" },
-  "keywords": ["sri-lanka", "nic", "phone", "holidays", "poya", "districts", "amount-in-words", "sinhala", "tamil", "cheque"],
-  "publishConfig": { "access": "public" }
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "sri-lanka",
+    "nic",
+    "phone",
+    "holidays",
+    "poya",
+    "districts",
+    "amount-in-words",
+    "sinhala",
+    "tamil",
+    "cheque"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sandaru-sdm/simpleidea-libs.git",
+    "directory": "packages/lanka"
+  },
+  "homepage": "https://github.com/sandaru-sdm/simpleidea-libs/tree/main/packages/lanka#readme"
 }

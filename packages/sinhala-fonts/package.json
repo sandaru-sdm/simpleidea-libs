@@ -5,14 +5,28 @@
   "license": "MIT",
   "author": "Simple Idea (https://simpleidea.lk)",
   "type": "module",
-  "sideEffects": ["*.css"],
+  "sideEffects": [
+    "*.css"
+  ],
   "exports": {
-    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
     "./*.css": "./css/*.css"
   },
   "types": "./dist/index.d.ts",
-  "files": ["dist", "css", "README.md", "CHANGELOG.md", "LICENSE", "NOTICE"],
-  "scripts": { "build": "tsc -p tsconfig.json" },
+  "files": [
+    "dist",
+    "css",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
   "dependencies": {
     "@fontsource-variable/gemunu-libre": "^5.3.1",
     "@fontsource-variable/noto-sans-sinhala": "^5.3.1",
@@ -21,6 +35,21 @@
     "@fontsource-variable/yaldevi": "^5.3.1",
     "@fontsource/abhaya-libre": "^5.3.1"
   },
-  "keywords": ["sinhala", "fonts", "webfont", "abhaya-libre", "noto-sans-sinhala", "sri-lanka"],
-  "publishConfig": { "access": "public" }
+  "keywords": [
+    "sinhala",
+    "fonts",
+    "webfont",
+    "abhaya-libre",
+    "noto-sans-sinhala",
+    "sri-lanka"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sandaru-sdm/simpleidea-libs.git",
+    "directory": "packages/sinhala-fonts"
+  },
+  "homepage": "https://github.com/sandaru-sdm/simpleidea-libs/tree/main/packages/sinhala-fonts#readme"
 }

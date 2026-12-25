@@ -7,12 +7,42 @@
   "type": "module",
   "sideEffects": false,
   "exports": {
-    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" }
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
   },
   "types": "./dist/index.d.ts",
-  "files": ["dist", "README.md", "CHANGELOG.md", "LICENSE", "NOTICE"],
-  "engines": { "node": ">=22" },
-  "scripts": { "build": "tsc -p tsconfig.json" },
-  "keywords": ["sinhala", "unicode", "fm-abhaya", "dl-manel", "kaputa", "legacy-font", "sri-lanka", "converter"],
-  "publishConfig": { "access": "public" }
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "sinhala",
+    "unicode",
+    "fm-abhaya",
+    "dl-manel",
+    "kaputa",
+    "legacy-font",
+    "sri-lanka",
+    "converter"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sandaru-sdm/simpleidea-libs.git",
+    "directory": "packages/sinhala"
+  },
+  "homepage": "https://github.com/sandaru-sdm/simpleidea-libs/tree/main/packages/sinhala#readme"
 }

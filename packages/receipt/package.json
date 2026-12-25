@@ -5,19 +5,66 @@
   "license": "MIT",
   "author": "Simple Idea (https://simpleidea.lk)",
   "type": "module",
-  "sideEffects": ["*.css"],
+  "sideEffects": [
+    "*.css"
+  ],
   "exports": {
-    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
-    "./react": { "types": "./dist/react.d.ts", "default": "./dist/react.js" },
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "default": "./dist/react.js"
+    },
     "./designer.css": "./css/designer.css"
   },
   "types": "./dist/index.d.ts",
-  "files": ["dist", "css", "README.md", "CHANGELOG.md", "LICENSE", "NOTICE"],
-  "engines": { "node": ">=22" },
-  "scripts": { "build": "tsc -p tsconfig.json" },
-  "dependencies": { "uqr": "^0.1.3" },
-  "peerDependencies": { "react": ">=18" },
-  "peerDependenciesMeta": { "react": { "optional": true } },
-  "keywords": ["receipt", "thermal", "print", "58mm", "80mm", "invoice", "pos", "sinhala", "tamil", "react", "designer"],
-  "publishConfig": { "access": "public" }
+  "files": [
+    "dist",
+    "css",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "uqr": "^0.1.3"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "receipt",
+    "thermal",
+    "print",
+    "58mm",
+    "80mm",
+    "invoice",
+    "pos",
+    "sinhala",
+    "tamil",
+    "react",
+    "designer"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sandaru-sdm/simpleidea-libs.git",
+    "directory": "packages/receipt"
+  },
+  "homepage": "https://github.com/sandaru-sdm/simpleidea-libs/tree/main/packages/receipt#readme"
 }
