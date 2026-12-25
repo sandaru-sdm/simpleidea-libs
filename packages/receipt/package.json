@@ -1,5 +1,5 @@
 {
-  "name": "@simpleidea/receipt",
+  "name": "@simpleidealabs/receipt",
   "version": "0.1.0",
   "description": "One receipt design for 58mm and 80mm rolls, A5 and A4, with a visual designer for React. Prints Sinhala and Tamil.",
   "license": "MIT",

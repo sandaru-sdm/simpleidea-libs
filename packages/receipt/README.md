@@ -1,17 +1,17 @@
-# @simpleidea/receipt
+# @simpleidealabs/receipt
 
 One receipt design for 58mm and 80mm rolls, A5 and A4. Comes with a visual designer for React, and prints Sinhala and Tamil correctly because the browser draws the letters.
 
 It prints through the browser's normal print window. No printer driver, no server.
 
 ```sh
-npm i @simpleidea/receipt
+npm i @simpleidealabs/receipt
 ```
 
 ## Print a receipt
 
 ```ts
-import { printReceipt, defaultTemplate, type Receipt } from "@simpleidea/receipt";
+import { printReceipt, defaultTemplate, type Receipt } from "@simpleidealabs/receipt";
 
 const receipt: Receipt = {
   shop: { name: "Your Shop", address: "12 Main Street", phone: "011 234 5678" },
@@ -34,9 +34,9 @@ The kit prints the totals you give it. It does no arithmetic.
 
 ```tsx
 import { useState } from "react";
-import { defaultTemplate } from "@simpleidea/receipt";
-import { ReceiptDesigner } from "@simpleidea/receipt/react";
-import "@simpleidea/receipt/designer.css";
+import { defaultTemplate } from "@simpleidealabs/receipt";
+import { ReceiptDesigner } from "@simpleidealabs/receipt/react";
+import "@simpleidealabs/receipt/designer.css";
 
 function Settings() {
   const [template, setTemplate] = useState(defaultTemplate);

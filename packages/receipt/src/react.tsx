@@ -68,7 +68,7 @@ export interface ReceiptDesignerProps extends RenderOptions {
   className?: string;
 }
 
-/** Edit a template by blocks, with a live preview. Import `@simpleidea/receipt/designer.css` for the looks. */
+/** Edit a template by blocks, with a live preview. Import `@simpleidealabs/receipt/designer.css` for the looks. */
 export function ReceiptDesigner({ value, onChange, sample = sampleReceipt, paper: paperProp, onPaperChange, className, ...options }: ReceiptDesignerProps) {
   const [ownPaper, setOwnPaper] = useState<Paper>("80mm");
   const paper = paperProp ?? ownPaper;

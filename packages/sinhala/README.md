@@ -1,17 +1,17 @@
-# @simpleidea/sinhala
+# @simpleidealabs/sinhala
 
 Turn text typed in old Sinhala fonts (FM Abhaya, DL-Manel, Kaputa) into Unicode, and back. English in the middle of a sentence stays English.
 
 No dependencies. Works in the browser and in Node 22 or later. Text never leaves your app.
 
 ```sh
-npm install @simpleidea/sinhala
+npm install @simpleidealabs/sinhala
 ```
 
 ## Old font to Unicode
 
 ```js
-import { toUnicode } from "@simpleidea/sinhala";
+import { toUnicode } from "@simpleidealabs/sinhala";
 
 toUnicode("fldfyduo@");                      // කොහොමද?
 toUnicode("kW", { font: "kaputa" });         // කී
@@ -23,7 +23,7 @@ In an old font, the letter `H` *is* a Sinhala sign. Plain text does not say whic
 ## Unicode to old font
 
 ```js
-import { fromUnicode, fromUnicodeRuns, runsToHtml } from "@simpleidea/sinhala";
+import { fromUnicode, fromUnicodeRuns, runsToHtml } from "@simpleidealabs/sinhala";
 
 fromUnicode("ලංකාව");                 // ,xldj
 
@@ -40,7 +40,7 @@ Show `legacy` runs in the old font and `other` runs in a normal font.
 ## Is this old text?
 
 ```js
-import { looksLegacy } from "@simpleidea/sinhala";
+import { looksLegacy } from "@simpleidealabs/sinhala";
 looksLegacy("uqøK fiajdj"); // 0.5
 looksLegacy("Hello there"); // 0
 ```
@@ -55,7 +55,7 @@ It gives the share of words that look like old text. Treat it as a guess and ask
 | `"dl-manel"` | DL-Manel |
 | `"kaputa"` | Kaputadotcom |
 
-This package does not include any font files. For Unicode web fonts see `@simpleidea/sinhala-fonts`.
+This package does not include any font files. For Unicode web fonts see `@simpleidealabs/sinhala-fonts`.
 
 ## Limits
 

@@ -28,7 +28,7 @@ const font = (
   fontFamily: `"${name}${variable ? " Variable" : ""}", ${generic}`,
   weights,
   variable,
-  css: `@simpleidea/sinhala-fonts/${id}.css`,
+  css: `@simpleidealabs/sinhala-fonts/${id}.css`,
   bestFor,
   licence: "OFL-1.1",
   download: `https://fonts.google.com/specimen/${name.replaceAll(" ", "+")}`,

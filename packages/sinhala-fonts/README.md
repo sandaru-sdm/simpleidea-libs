@@ -1,16 +1,16 @@
-# @simpleidea/sinhala-fonts
+# @simpleidealabs/sinhala-fonts
 
 Six free Sinhala web fonts, served from your own site, with line height that suits Sinhala.
 
 ```sh
-npm install @simpleidea/sinhala-fonts
+npm install @simpleidealabs/sinhala-fonts
 ```
 
 Works with Vite, Next.js, Astro and any other bundler that can import CSS from npm.
 
 ```js
-import "@simpleidea/sinhala-fonts/abhaya-libre.css";
-import "@simpleidea/sinhala-fonts/base.css";
+import "@simpleidealabs/sinhala-fonts/abhaya-libre.css";
+import "@simpleidealabs/sinhala-fonts/base.css";
 ```
 
 ```html
@@ -31,7 +31,7 @@ Mark Sinhala text with `lang="si"`. `base.css` then applies the font and a line 
 Need the list in code, for a font picker?
 
 ```js
-import { sinhalaFonts } from "@simpleidea/sinhala-fonts";
+import { sinhalaFonts } from "@simpleidealabs/sinhala-fonts";
 // id, name, fontFamily, weights, variable, css, bestFor, licence, download
 ```
 
@@ -39,4 +39,4 @@ import { sinhalaFonts } from "@simpleidea/sinhala-fonts";
 
 The code is MIT, by [Simple Idea](https://simpleidea.lk). The fonts are OFL-1.1 and come from [Fontsource](https://fontsource.org). You may use them on websites and in print, including paid work. You may not sell the font files on their own.
 
-To convert old FM text to Unicode, see `@simpleidea/sinhala`.
+To convert old FM text to Unicode, see `@simpleidealabs/sinhala`.

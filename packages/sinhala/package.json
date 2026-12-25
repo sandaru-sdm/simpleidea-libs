@@ -1,5 +1,5 @@
 {
-  "name": "@simpleidea/sinhala",
+  "name": "@simpleidealabs/sinhala",
   "version": "0.1.0",
   "description": "Convert old Sinhala font text (FM, DL-Manel, Kaputa) to Unicode and back, with mixed English kept safe.",
   "license": "MIT",
