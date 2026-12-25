@@ -1,0 +1,85 @@
+{
+  "note": "legacy text was generated with legacy-fonts-to-unicode 1.0.0 (MIT). confirmedBy2 means the older sinhala-unicode 2.0.0 also read it back to the same Unicode. Check the rest against a real FM document before trusting them.",
+  "cases": [
+    {
+      "unicode": "ශ්‍රී ලංකා ප්‍රජාතාන්ත්‍රික සමාජවාදී ජනරජය",
+      "legacy": "› ,xld m%cd;dka;%sl iudcjd§ ckrch",
+      "confirmedBy2": false
+    },
+    {
+      "unicode": "ගෞරවනීය ක්‍රෛස්තව",
+      "legacy": "f.!rjkSh ffl%ia;j",
+      "confirmedBy2": false
+    },
+    {
+      "unicode": "ක්‍ෂේත්‍රය",
+      "legacy": "fCIa;%h",
+      "confirmedBy2": false
+    },
+    {
+      "unicode": "කෝච්චිය කොළඹ කෞශල්‍ය",
+      "legacy": "fldaÉÑh fld<U fl!Y,H",
+      "confirmedBy2": true
+    },
+    {
+      "unicode": "ඥානය ප්‍රඥාව",
+      "legacy": "{dkh m%{dj",
+      "confirmedBy2": false
+    },
+    {
+      "unicode": "සංස්කෘතිය කෘෂිකර්ම",
+      "legacy": "ixialD;sh lDIsl¾u",
+      "confirmedBy2": true
+    },
+    {
+      "unicode": "රුපියල් 1,500.00 (එක්දහස් පන්සියය)",
+      "legacy": "remsh,a 1\"500'00 ^tlaoyia mkaishh&",
+      "confirmedBy2": false
+    },
+    {
+      "unicode": "මුද්‍රණ සේවාව",
+      "legacy": "uqøK fiajdj",
+      "confirmedBy2": true
+    },
+    {
+      "unicode": "ධර්මය වර්ෂය කාර්යාලය",
+      "legacy": "O¾uh j¾Ih ld¾hd,h",
+      "confirmedBy2": true
+    },
+    {
+      "unicode": "ඖෂධ ඓතිහාසික",
+      "legacy": "T!IO ft;sydisl",
+      "confirmedBy2": true
+    },
+    {
+      "unicode": "ලුණු ළූ රූපය",
+      "legacy": "¨Kq <Q rEmh",
+      "confirmedBy2": false
+    },
+    {
+      "unicode": "ඤාණ සඤ්ඤා",
+      "legacy": "[dK i[a[d",
+      "confirmedBy2": true
+    },
+    {
+      "unicode": "බුද්ධ ඔබ ඕනෑ ඊයේ",
+      "legacy": "nqoaO Tn ´kE Bfha",
+      "confirmedBy2": false
+    },
+    {
+      "unicode": "ඣ ඡන්දය ඨ ඪ",
+      "legacy": "® Pkaoh G V",
+      "confirmedBy2": false
+    },
+    {
+      "unicode": "වෘත්තීය දෛනික",
+      "legacy": "jD;a;Sh ffoksl",
+      "confirmedBy2": true
+    },
+    {
+      "unicode": "හ්‍රස්ව ද්‍රව්‍ය",
+      "legacy": "y%iaj øjH",
+      "confirmedBy2": false
+    }
+  ]
+}

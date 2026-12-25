@@ -1,0 +1,18 @@
+{
+  "name": "@simpleidea/sinhala",
+  "version": "0.1.0",
+  "description": "Convert old Sinhala font text (FM, DL-Manel, Kaputa) to Unicode and back, with mixed English kept safe.",
+  "license": "MIT",
+  "author": "Simple Idea (https://simpleidea.lk)",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" }
+  },
+  "types": "./dist/index.d.ts",
+  "files": ["dist", "README.md", "CHANGELOG.md", "LICENSE", "NOTICE"],
+  "engines": { "node": ">=22" },
+  "scripts": { "build": "tsc -p tsconfig.json" },
+  "keywords": ["sinhala", "unicode", "fm-abhaya", "dl-manel", "kaputa", "legacy-font", "sri-lanka", "converter"],
+  "publishConfig": { "access": "public" }
+}

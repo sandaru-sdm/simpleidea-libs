@@ -1,0 +1,15 @@
+@simpleidea/sinhala
+Copyright (c) 2026 Simple Idea. MIT License.
+
+The glyph tables and reordering rules are adapted from these MIT-licensed projects:
+
+- legacy-fonts-to-unicode, Copyright (c) 2026 Osama Mumtaz
+  https://github.com/osamamumtaz01/legacy-fonts-to-unicode
+- Pandukabhaya, Copyright (c) 2024 akuruAI
+  https://github.com/akuruAI/pandukabhaya
+- sinhala-unicode-converter (npm: sinhala-unicode-coverter), Janaka Chathuranga
+  https://github.com/Open-SL/sinhala-unicode-converter
+  based on the converter by the Language Technology Research Laboratory,
+  University of Colombo School of Computing (2011)
+
+The MIT License text in LICENSE applies to those parts too.

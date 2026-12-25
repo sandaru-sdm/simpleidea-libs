@@ -1,0 +1,6 @@
+@simpleidea/sinhala-fonts
+Copyright (c) 2026 Simple Idea. MIT License.
+
+This package does not contain font files. It installs them from Fontsource
+(https://fontsource.org). Each font keeps its own licence, the SIL Open Font
+License 1.1 (https://openfontlicense.org), included in its npm package.

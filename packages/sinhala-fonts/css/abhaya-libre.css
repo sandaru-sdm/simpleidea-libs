@@ -1,0 +1,5 @@
+@import "@fontsource/abhaya-libre/400.css";
+@import "@fontsource/abhaya-libre/700.css";
+:root {
+  --font-sinhala: "Abhaya Libre", serif;
+}

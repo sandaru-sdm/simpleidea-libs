@@ -1,0 +1,16 @@
+/* Sinhala letters are taller than Latin ones: vowel signs sit above and below the line. */
+:lang(si) {
+  font-family: var(--font-sinhala, "Noto Sans Sinhala", sans-serif);
+  line-height: 1.75;
+  /* Extra spacing pulls joined letters apart. */
+  letter-spacing: normal;
+}
+
+:is(h1, h2, h3, h4, h5, h6):lang(si) {
+  line-height: 1.4;
+}
+
+:is(button, input, select, textarea):lang(si) {
+  font: inherit;
+  line-height: 1.5;
+}

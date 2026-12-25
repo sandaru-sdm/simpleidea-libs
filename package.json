@@ -1,0 +1,15 @@
+{
+  "name": "simpleidea-libs",
+  "private": true,
+  "type": "module",
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "publint": "^0.3.25",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

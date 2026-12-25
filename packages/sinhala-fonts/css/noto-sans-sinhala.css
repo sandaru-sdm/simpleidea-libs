@@ -1,0 +1,4 @@
+@import "@fontsource-variable/noto-sans-sinhala/wght.css";
+:root {
+  --font-sinhala: "Noto Sans Sinhala Variable", sans-serif;
+}

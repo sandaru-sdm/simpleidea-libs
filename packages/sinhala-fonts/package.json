@@ -1,0 +1,26 @@
+{
+  "name": "@simpleidea/sinhala-fonts",
+  "version": "0.1.0",
+  "description": "Six free Sinhala web fonts with sensible line height and one-line setup.",
+  "license": "MIT",
+  "author": "Simple Idea (https://simpleidea.lk)",
+  "type": "module",
+  "sideEffects": ["*.css"],
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./*.css": "./css/*.css"
+  },
+  "types": "./dist/index.d.ts",
+  "files": ["dist", "css", "README.md", "CHANGELOG.md", "LICENSE", "NOTICE"],
+  "scripts": { "build": "tsc -p tsconfig.json" },
+  "dependencies": {
+    "@fontsource-variable/gemunu-libre": "^5.3.1",
+    "@fontsource-variable/noto-sans-sinhala": "^5.3.1",
+    "@fontsource-variable/noto-serif-sinhala": "^5.3.1",
+    "@fontsource-variable/stick-no-bills": "^5.3.1",
+    "@fontsource-variable/yaldevi": "^5.3.1",
+    "@fontsource/abhaya-libre": "^5.3.1"
+  },
+  "keywords": ["sinhala", "fonts", "webfont", "abhaya-libre", "noto-sans-sinhala", "sri-lanka"],
+  "publishConfig": { "access": "public" }
+}
