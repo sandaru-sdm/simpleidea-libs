@@ -44,7 +44,7 @@ function Settings() {
 }
 ```
 
-`ReceiptView` shows a receipt without the editor. Change the colours with the `--si-*` variables in `designer.css`.
+`ReceiptView` shows a receipt without the editor. To change the colours, set the `--si-*` variables from `designer.css` on `.si-designer` in your own CSS.
 
 ## Templates
 

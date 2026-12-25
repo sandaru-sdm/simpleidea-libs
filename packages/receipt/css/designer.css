@@ -1,4 +1,4 @@
-.si-designer {
+:where(.si-designer) {
   --si-text: #111827;
   --si-muted: #4b5563;
   --si-border: #9ca3af;
