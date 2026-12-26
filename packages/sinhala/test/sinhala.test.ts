@@ -68,6 +68,16 @@ describe("mixed English", () => {
   });
 });
 
+describe("a Word document set in FM Ababld, FM Basuru and FM Bindumathi", () => {
+  const lines = JSON.parse(readFileSync(new URL("./fm-document.json", import.meta.url), "utf8")) as { legacy: string; unicode: string }[];
+  it.each(lines)("reads $unicode", ({ unicode, legacy }) => expect(toUnicode(legacy)).toBe(unicode));
+  it.each(lines)("writes $unicode", ({ unicode, legacy }) => expect(fromUnicode(unicode)).toBe(legacy));
+  it("still reads the other ways to type the same letters", () => {
+    expect(toUnicode("› iu`.")).toBe("ශ්\u200dරී සමඟ");
+    expect(toUnicode(fromUnicode("අඟුරු"))).toBe("අඟුරු");
+  });
+});
+
 describe("runsToHtml", () => {
   it("escapes text and font names", () => {
     const html = runsToHtml([{ kind: "other", text: "<img src=x> & 'a'\nb" }], { legacyFamily: "FMAbhaya", otherFamily: `Arial';x:url("y")` });

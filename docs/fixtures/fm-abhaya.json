@@ -1,9 +1,9 @@
 {
-  "note": "legacy text was generated with legacy-fonts-to-unicode 1.0.0 (MIT). confirmedBy2 means the older sinhala-unicode 2.0.0 also read it back to the same Unicode. Check the rest against a real FM document before trusting them.",
+  "note": "legacy text was generated with legacy-fonts-to-unicode 1.0.0 (MIT). confirmedBy2 means the older sinhala-unicode 2.0.0 also read it back to the same Unicode. Check the rest against a real FM document before trusting them. The first case was changed to match one (packages/sinhala/test/fm-document.json).",
   "cases": [
     {
       "unicode": "ශ්‍රී ලංකා ප්‍රජාතාන්ත්‍රික සමාජවාදී ජනරජය",
-      "legacy": "› ,xld m%cd;dka;%sl iudcjd§ ckrch",
+      "legacy": "Y%S ,xld m%cd;dka;%sl iudcjd§ ckrch",
       "confirmedBy2": false
     },
     {

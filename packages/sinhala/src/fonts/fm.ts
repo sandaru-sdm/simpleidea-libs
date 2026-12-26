@@ -83,9 +83,9 @@ export const fm: FontTable = {
     "‰": "ද" + JOIN + "වි", "›": "ශ" + JOIN + "රී",
     "∙": "×", "−": "÷", "²": "•", "—": '"', "•": "x", "µ": "i", "¶": "v", "¸": "I", "¹": "V", "º": "X",
   },
-  letters: { ...invert(consonants), ...vowels, "ඟ": "`.", "ඦ": "`P" },
+  letters: { ...invert(consonants), ...vowels, "ඦ": "`P" },
   signs,
-  ligatures: { ...writable(ligaturesToWrite), ...typedLigatures },
+  ligatures: { ...writable(ligaturesToWrite), ...typedLigatures, "ඟු": "Õ=", "ඟූ": "Õ+" },
   conjuncts: {
     ["ක" + JOIN + "ෂ"]: "CI", ["ක" + JOIN + "ව"]: "Cj", ["ත" + JOIN + "ථ"]: "†", ["ත" + JOIN + "ව"]: "…",
     ["න" + JOIN + "ද"]: "‡", ["න" + JOIN + "ධ"]: "JO", ["ද" + JOIN + "ව"]: "„", ["ද" + JOIN + "ධ"]: "Š",
@@ -96,5 +96,5 @@ export const fm: FontTable = {
   yansaya: "H",
   rakaransaya: "%",
   repaya: "_",
-  syllables: { ["ශ" + JOIN + "රී"]: "›" },
+  syllables: {},
 };
